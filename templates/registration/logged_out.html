@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Logged Out
+{% endblock %}
+
+{% block content %}
+    <h1>Logged out!</h1>
+    <p>Thnank you for sprending some quality time with the website today</p>
+    <br/>
+    <p>if you want to go back <a href="{% url 'login' %}">click here</a> to login again.</p>
+{% endblock %}
