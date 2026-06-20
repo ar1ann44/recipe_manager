@@ -1,0 +1,109 @@
+:root {
+    --beige:        #F5F0E8;
+    --brown-dark:   #4A2C17;
+    --brown-medium: #7B4A2D;
+    --brown-light:  #C8956C;
+    --cream:        #FDF8F2;
+    --text-dark:    #2C1810;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    background-color: var(--cream);
+    color: var(--text-dark);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+}
+
+.navbar {
+    background-color: var(--beige);
+    border-bottom: 1px solid var(--brown-light);
+}
+
+.navbar-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+    color: var(--brown-dark) !important;
+}
+
+.nav-link {
+    color: var(--brown-medium) !important;
+}
+
+.nav-link:hover {
+    color: var(--brown-dark) !important;
+}
+
+footer {
+    background-color: var(--brown-dark);
+    color: var(--beige);
+}
+
+.footer-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+}
+
+.badge-user {
+    background-color: var(--brown-light);
+}
+
+.hero {
+    background-color: var(--beige);
+    border-radius: 8px;
+}
+
+.btn-sabor {
+    background-color: var(--brown-medium);
+    color: white;
+}
+
+.btn-sabor:hover {
+    background-color: var(--brown-dark);
+    color: white;
+}
+
+.btn-sabor-light {
+    background-color: var(--brown-light);
+    color: white;
+}
+
+.btn-sabor-light:hover {
+    background-color: var(--brown-medium);
+    color: white;
+}
+
+.icon-brown {
+    color: var(--brown-light);
+}
+
+.card-sabor {
+    border-color: var(--brown-light);
+}
+
+.card-sabor .card-footer {
+    background-color: var(--beige);
+}
+
+.card-sabor .card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.hr-brown {
+    border-color: var(--brown-light);
+}
+
+.link-brown {
+    color: var(--brown-medium);
+}
+
+.pagination .page-link {
+    color: var(--brown-medium);
+}
+
+.pagination .page-item.disabled .page-link {
+    color: var(--brown-dark);
+}

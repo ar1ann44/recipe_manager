@@ -1,8 +1,37 @@
 {% extends 'base.html' %}
 
-{% block title %}Home{% endblock %}
+{% block title %}Home — Sabor{% endblock %}
 
 {% block content %}
-    <h1>Home</h1>
-    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Culpa placeat, eaque laboriosam similique numquam dolores neque ut corporis harum? Omnis repudiandae repellat ea iure voluptatibus eos quo accusamus. Ipsa, tenetur?</p>
+
+    <div class="py-5 text-center hero">
+        <h1 class="display-5">Welcome to Sabor</h1>
+        <p class="lead text-muted">Your recipes, your story.</p>
+        <a href="{% url 'recipe_list' %}" class="btn btn-lg mt-2 btn-sabor">
+            Browse Recipes
+        </a>
+    </div>
+
+    <div class="row text-center mt-5 g-4">
+
+        <div class="col-md-4">
+            <i class="bi bi-journal-richtext fs-1 icon-brown"></i>
+            <h5 class="mt-3">Save Your Recipes</h5>
+            <p class="text-muted">Keep all your favorite recipes in one place, organized and easy to find.</p>
+        </div>
+
+        <div class="col-md-4">
+            <i class="bi bi-people fs-1 icon-brown"></i>
+            <h5 class="mt-3">Share With Others</h5>
+            <p class="text-muted">Publish your creations and inspire other home cooks around the world.</p>
+        </div>
+
+        <div class="col-md-4">
+            <i class="bi bi-heart fs-1 icon-brown"></i>
+            <h5 class="mt-3">Cook With Love</h5>
+            <p class="text-muted">Every recipe has a story. Start writing yours today.</p>
+        </div>
+
+    </div>
+
 {% endblock %}

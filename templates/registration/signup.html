@@ -1,15 +1,36 @@
 {% extends 'base.html' %}
 {% load crispy_forms_tags %}
 
-{% block title %}
-Sign Up
-{% endblock %}
+{% block title %}Sign Up — Sabor{% endblock %}
 
 {% block content %}
-    <h1>Sign up</h1>
-    <form method="post">
-        {% csrf_token %}
-        {{ form|crispy }}
-        <input type="submit" value="Create" class="btn btn-success">
-    </form>
+
+    <div class="row justify-content-center mt-4">
+        <div class="col-md-5">
+
+            <div class="card card-sabor">
+                <div class="card-body p-4">
+
+                    <h2 class="text-center mb-1">Join Sabor</h2>
+                    <p class="text-center text-muted mb-4">Create your free account</p>
+
+                    <form method="post">
+                        {% csrf_token %}
+                        {{ form|crispy }}
+                        <div class="d-grid mt-3">
+                            <button type="submit" class="btn btn-sabor">Create Account</button>
+                        </div>
+                    </form>
+
+                    <p class="text-center text-muted mt-3 mb-0">
+                        Already have an account?
+                        <a href="{% url 'login' %}" class="link-brown">Log in</a>
+                    </p>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
 {% endblock %}

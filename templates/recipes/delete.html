@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="container my-4">
+    <div class="row justify-content-center">
+        <div class="col-md-6 text-center">
+
+            <h2>Delete Recipe</h2>
+            <p class="text-muted">
+                Are you sure you want to delete <strong>{{ object.title }}</strong>?
+                This action cannot be undone.
+            </p>
+
+            <form method="post">
+                {% csrf_token %}
+                <button type="submit" class="btn btn-danger me-2">Yes, delete it</button>
+                <a href="{% url 'recipe_detail' object.slug %}" class="btn btn-outline-secondary">
+                    Cancel
+                </a>
+            </form>
+
+        </div>
+    </div>
+</div>
+{% endblock %}

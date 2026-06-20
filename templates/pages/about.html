@@ -1,9 +1,41 @@
 {% extends 'base.html' %}
 
-{% block title %}About{% endblock %}
+{% block title %}About — Sabor{% endblock %}
 
 {% block content %}
-    <h1>About</h1>
-    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Culpa placeat, eaque laboriosam similique numquam dolores neque ut corporis harum? Omnis repudiandae repellat ea iure voluptatibus eos quo accusamus. Ipsa, tenetur?</p>
-    
+
+    <div class="py-4 text-center hero">
+        <h1>About Sabor</h1>
+        <p class="text-muted">A place for food lovers, home cooks, and kitchen dreamers.</p>
+    </div>
+
+    <div class="row justify-content-center mt-4">
+        <div class="col-md-8">
+            <h4>Our Mission</h4>
+            <p>Sabor was created for people who believe that cooking is more than just food —
+            it is memory, culture, and love passed down through generations.</p>
+            <p>Whether you are sharing your grandmother's tamale recipe or experimenting with
+            a new dessert on a Sunday afternoon, Sabor gives you a simple, warm space to
+            write it down and share it with the world.</p>
+
+            <hr class="hr-brown">
+
+            <h4>What You Can Do</h4>
+            <ul class="list-unstyled">
+                <li class="mb-2">
+                    <i class="bi bi-check-circle-fill me-2 icon-brown"></i>
+                    Create and manage your personal recipe collection
+                </li>
+                <li class="mb-2">
+                    <i class="bi bi-check-circle-fill me-2 icon-brown"></i>
+                    Add ingredients, prep times, and step-by-step instructions
+                </li>
+                <li class="mb-2">
+                    <i class="bi bi-check-circle-fill me-2 icon-brown"></i>
+                    Publish recipes to share with the Sabor community
+                </li>
+            </ul>
+        </div>
+    </div>
+
 {% endblock %}
